@@ -41,4 +41,23 @@ app.*.map.json
 
 # Exceptions to above rules.
 !/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
-android/app/google-services.json
+android/app/google-services.jsonnode_modules/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.DS_Store
+*.log
+*.env
+.env*
+pubspec.lock
+node_modules/
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.DS_Store
+*.log
+*.env
+.env*
+pubspec.lock
